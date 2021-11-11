@@ -1,4 +1,4 @@
-# last day before the demo day and this means that tomorrow we are officially graduated :dizzy: !!!!!  
+# last two days before the demo day :dizzy: !!!!!  
 
 Hello it' s Laura again :wave: this is what we did today:
 
